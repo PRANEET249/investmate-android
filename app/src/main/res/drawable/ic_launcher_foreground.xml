@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shield outline -->
+    <path
+        android:fillColor="#064E3B"
+        android:strokeColor="#10B981"
+        android:strokeWidth="3"
+        android:pathData="M54,24 L78,33 L78,56 C78,70 67,80 54,85 C41,80 30,70 30,56 L30,33 Z" />
+    <!-- Upward wealth chart line -->
+    <path
+        android:strokeColor="#34D399"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M39,62 L49,53 L56,58 L69,43" />
+    <!-- Gold arrow tip -->
+    <path
+        android:strokeColor="#F59E0B"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M61,43 L69,43 L69,51" />
+</vector>

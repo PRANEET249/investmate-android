@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">InvestMate</string>
+    <string name="app_tagline">Plan Today. Secure Tomorrow.</string>
+
+    <!-- Auth & Identity -->
+    <string name="login_title">Namaste, Welcome to InvestMate</string>
+    <string name="login_subtitle">Your Secure Companion for Investment Tracking &amp; Financial Vision</string>
+    <string name="sign_in">Get Started</string>
+    <string name="logout">Sign Out</string>
+    <string name="mock_sign_in_hint">Simulating account authorization as Rohan...</string>
+
+    <!-- Appbar / Workspaces -->
+    <string name="welcome_back">Namaste, %1$s</string>
+    <string name="default_workspace">Personal Workspace</string>
+    <string name="new_workspace">New Workspace</string>
+
+    <!-- Navigation Destinations -->
+    <string name="nav_home">Home</string>
+    <string name="nav_goals">Goals</string>
+    <string name="nav_investments">Investments</string>
+    <string name="nav_news">Guides</string>
+    <string name="nav_calculators">Calculators</string>
+
+    <!-- General Financial labels -->
+    <string name="net_worth_heading">Net Worth</string>
+    <string name="net_worth_subtitle">Goal progress: %1$s%%</string>
+    <string name="plan_goals">Plan Goals</string>
+    <string name="track_investments">Track Investments</string>
+    <string name="currency_inr_symbol">₹</string>
+
+    <!-- Sponsored Placement label -->
+    <string name="sponsored">Sponsored</string>
+    <string name="mock_news_preview">Latest RBI rate update to maintain repo rate steady...</string>
+</resources>

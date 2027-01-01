@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">इन्वेस्टमेट (InvestMate)</string>
+    <string name="app_tagline">आज की योजना। कल की सुरक्षा।</string>
+
+    <!-- Auth & Identity -->
+    <string name="login_title">नमस्ते, इन्वेस्टमेट में आपका स्वागत है</string>
+    <string name="login_subtitle">निवेश ट्रैकिंग और जीवन लक्ष्यों के लिए आपका सुरक्षित साथी</string>
+    <string name="sign_in">शुरू करें</string>
+    <string name="logout">बाहर जाएं (Sign Out)</string>
+    <string name="mock_sign_in_hint">रोहन के रूप में सिमुलेटेड खाता शुरू हो रहा है...</string>
+
+    <!-- Appbar / Workspaces -->
+    <string name="welcome_back">नमस्ते, %1$s</string>
+    <string name="default_workspace">व्यक्तिगत कार्यस्थान</string>
+    <string name="new_workspace">नया कार्यस्थान</string>
+
+    <!-- Navigation Destinations -->
+    <string name="nav_home">होम</string>
+    <string name="nav_goals">लक्ष्य</string>
+    <string name="nav_investments">निवेश</string>
+    <string name="nav_news">समाचार</string>
+    <string name="nav_calculators">कैलकुलेटर</string>
+
+    <!-- General Financial labels -->
+    <string name="net_worth_heading">नेट वर्थ (कुल संपत्ति)</string>
+    <string name="net_worth_subtitle">लक्ष्य प्रगति: %1$s%%</string>
+    <string name="plan_goals">योजना लक्ष्य</string>
+    <string name="track_investments">निवेश ट्रैकिंग</string>
+    <string name="currency_inr_symbol">₹</string>
+
+    <!-- Sponsored Placement label -->
+    <string name="sponsored">प्रायोजित</string>
+    <string name="mock_news_preview">आरबीआई की ताजा नीति दरों में कोई बदलाव नहीं...</string>
+</resources>

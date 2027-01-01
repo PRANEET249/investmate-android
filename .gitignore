@@ -1,0 +1,9 @@
+﻿
+# Phase 8 Release Secrets
+*.jks
+*.keystore
+keystore.properties
+local.properties
+/build
+/app/build
+

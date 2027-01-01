@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <include domain="database" path="investmate_secure_db" requireFlags="clientSideEncryption" />
+    <include domain="database" path="investmate_secure_db-wal" requireFlags="clientSideEncryption" />
+    <include domain="database" path="investmate_secure_db-shm" requireFlags="clientSideEncryption" />
+</full-backup-content>
